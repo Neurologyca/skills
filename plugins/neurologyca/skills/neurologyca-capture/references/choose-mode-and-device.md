@@ -41,6 +41,7 @@ Then decide by capability, in three levels. The verdict is `PrepareResult.captur
 - Private mode: no persistent cache (the models download again), and a recording lives in memory (`recording.storage-memory`).
 - Deferred: the quality depends on the bitrate and the light, not on the device's power; handheld devices record in portrait (`recording.rotate-to-portrait`).
 - kodec's minimum guidance (GPU, memory, camera), without brands or models: https://devlab.neurologyca.com/docs/start/devices-and-modes.md.
+- The connection decides too: real time sends a lot of data while it measures, so what counts is the **upload** speed; when it is too low, the wait grows and the session can fail, so offer deferred where it is turned on. The minimum and recommended speeds, and the waits with each: https://devlab.neurologyca.com/docs/concepts/performance.md.
 
 ## The capability check
 

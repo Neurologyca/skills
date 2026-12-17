@@ -4,7 +4,7 @@ description: "Integrates Neurologyca's Engine 2 HTTP API directly from a backend
 license: "Neurologyca Agent Skills License 1.0 (LICENSE.txt; published at /legal/skills-license): read freely; install and use with a Neurologyca account."
 compatibility: "Any language that speaks HTTPS from a backend; the key never leaves it. The scripts need Node.js 20 or later."
 metadata:
-  version: "1.1.39"
+  version: "1.1.40"
   sdk: "0.46.1"
   captureServer: "0.21.0"
   engineApi: "v2"
@@ -125,6 +125,7 @@ The flow that really runs is the HTTP path of the playground (https://devlab.neu
 | What the results hold, scales and live events | https://devlab.neurologyca.com/docs/concepts/results.md |
 | The baseline: when and how | https://devlab.neurologyca.com/docs/concepts/baseline.md |
 | Contexts, protocols, positions, mechanics and steps | https://devlab.neurologyca.com/docs/concepts/protocols.md |
+| How long the results take, upload speed, sizes, light and framing | https://devlab.neurologyca.com/docs/concepts/performance.md |
 | Limits, `qualityCode`, `reason` and the 2xx mistakes | https://devlab.neurologyca.com/docs/concepts/limits.md |
 | Test or production environment | https://devlab.neurologyca.com/docs/start/environments.md |
 | What changed between versions | https://devlab.neurologyca.com/docs/resources/changelog.md |
